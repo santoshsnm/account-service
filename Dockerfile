@@ -9,6 +9,5 @@ COPY target/*.jar app.jar
 # Expose the default Spring Boot port
 EXPOSE 8080
 
-
 # Execute the application
 ENTRYPOINT ["java", "-jar", "app.jar"]
